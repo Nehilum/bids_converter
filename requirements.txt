@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+pyEDFlib
+chardet
+PyYAML
